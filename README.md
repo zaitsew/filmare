@@ -135,4 +135,19 @@ Frame 5 passed: a photo of a hare is not private data. Frame 6 slipped past the 
 
 </details>
 
+<details>
+<summary>❄</summary>
+
+```text
+24 Dec, 21:02 · sleigh.mp4
+  frame 1   a hand, a glove         pass
+  frame 2   a paper list, unrolling
+  OCR       names, addresses, who was nice
+  verdict   REFUSED
+```
+
+The worst leak of the year is a list checked twice and masked never.
+
+</details>
+
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
