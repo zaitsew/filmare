@@ -135,18 +135,15 @@ Frame 5 passed: a photo of a hare is not private data. Frame 6 slipped past the 
 
 </details>
 
-<details>
-<summary>❄</summary>
 
-```text
-24 Dec, 21:02 · sleigh.mp4
+<details><summary>❄</summary>
+
+<img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:02 · sleigh.mp4
   frame 1   a hand, a glove         pass
   frame 2   a paper list, unrolling
   OCR       names, addresses, who was nice
   verdict   REFUSED
-```
-
-The worst leak of the year is a list checked twice and masked never.
+The worst leak of the year is a list checked twice and masked never.">
 
 </details>
 
