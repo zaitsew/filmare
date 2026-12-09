@@ -116,8 +116,7 @@ MIT licence.
 | [`AGENTS.md`](AGENTS.md) | Rules for agents working on this repo |
 | [`LICENSE`](LICENSE) | MIT licence text |
 
-
-<details><summary>❄</summary>
+<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:02 · sleigh.mp4
   frame 1   a hand, a glove         pass
@@ -125,7 +124,3 @@ MIT licence.
   OCR       names, addresses, who was nice
   verdict   REFUSED
 The worst leak of the year is a list checked twice and masked never.">
-
-</details>
-
-<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
