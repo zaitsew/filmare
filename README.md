@@ -118,6 +118,10 @@ MIT licence.
 
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
+---
+
+## Easter egg
+
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:02 · sleigh.mp4
   frame 1   a hand, a glove         pass
   frame 2   a paper list, unrolling
