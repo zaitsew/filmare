@@ -122,9 +122,8 @@ Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.m
 
 Code: MIT ([LICENSE](LICENSE)).
 
----
-
-## Easter egg
+<details>
+<summary>🎄</summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:02 · sleigh.mp4
   frame 1   a hand, a glove         pass
@@ -132,6 +131,8 @@ Code: MIT ([LICENSE](LICENSE)).
   OCR       names, addresses, who was nice
   verdict   REFUSED
 The worst leak of the year is a list checked twice and masked never.">
+
+</details>
 
 ---
 
