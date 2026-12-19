@@ -1,0 +1,32 @@
+name: Report a bug
+description: Something in filmare does not work as documented.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not paste keys, tokens, personal data or private session content.
+        To report a security vulnerability, use the private link on the issue chooser instead.
+  - type: input
+    id: where
+    attributes:
+      label: Command and platform
+      description: The command you ran and your macOS version. Paste the output of `filmare doctor` below.
+      placeholder: "filmare render <session> -o clip.mp4"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The shortest steps that show it.
+    validations:
+      required: false

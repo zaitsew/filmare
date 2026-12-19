@@ -114,6 +114,10 @@ agent-replay is built on [Remotion](https://www.remotion.dev), which has its own
 | [`AGENTS.md`](AGENTS.md) | Rules for agents working on this repo |
 | [`LICENSE`](LICENSE) | MIT licence text |
 
+## Contributing and security
+
+Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
+
 ## Licence
 
 Code: MIT ([LICENSE](LICENSE)).
