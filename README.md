@@ -123,7 +123,7 @@ Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.m
 Code: MIT ([LICENSE](LICENSE)).
 
 <details>
-<summary>🎄</summary>
+<summary>🎄 <b>21:02. The video that was refused at frame 2</b></summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 21:02 · sleigh.mp4
   frame 1   a hand, a glove         pass
